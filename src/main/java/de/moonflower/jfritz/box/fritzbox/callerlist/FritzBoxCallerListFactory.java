@@ -17,6 +17,8 @@ public class FritzBoxCallerListFactory {
 				result = new FritzBoxCallList_Pre_04_86(fritzBox, callbackListener);
 			} else if (firmware.isLowerThan(5, 28)) {
 				result = new FritzBoxCallList_Pre_05_28(fritzBox, callbackListener);
+			} else if (firmware.isLowerThan(7, 20)) {
+				result = new FritzBoxCallList_Pre_07_20(fritzBox, callbackListener);
 			} else {
 				result = new FritzBoxCallList_Actual(fritzBox, callbackListener);
 			}

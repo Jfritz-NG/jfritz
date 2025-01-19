@@ -18,12 +18,12 @@ import org.jfritz.fboxlib.exceptions.InvalidCredentialsException;
 import org.jfritz.fboxlib.exceptions.LoginBlockedException;
 import org.jfritz.fboxlib.exceptions.PageNotFoundException;
 
-public class FritzBoxCallList_Actual extends FritzBoxCallList_Pre_05_28 {
+public class FritzBoxCallList_Pre_07_20 extends FritzBoxCallList_Pre_05_28 {
 
 	private static String GET_CSV_LIST = "?csv=";
     private Vector<Call> calls = new Vector<Call>();
 
-	public FritzBoxCallList_Actual(FritzBox fritzBox, Vector<BoxCallBackListener> callbackListener) {
+	public FritzBoxCallList_Pre_07_20(FritzBox fritzBox, Vector<BoxCallBackListener> callbackListener) {
 		super(fritzBox, callbackListener);
 	}
 
@@ -38,7 +38,7 @@ public class FritzBoxCallList_Actual extends FritzBoxCallList_Pre_05_28 {
 		return calls;
 	}
 
-	private String getFonCallsListLuaUrl() {
+	protected String getFonCallsListLuaUrl() {
 		return "/fon_num/foncalls_list.lua"; //$NON-NLS-1$
 	}
 

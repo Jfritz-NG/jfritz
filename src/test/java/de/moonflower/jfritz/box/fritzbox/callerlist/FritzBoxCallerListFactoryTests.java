@@ -37,14 +37,22 @@ public class FritzBoxCallerListFactoryTests {
 	private void assertFirmwareClass(Class expected, BoxCallListInterface actual) {
 		if (expected == FritzBoxCallList_Actual.class) {
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Actual);
+			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_07_20);
+			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_05_28);
+			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_04_86);
+		} else if (expected == FritzBoxCallList_Pre_07_20.class) {
+			Assert.assertFalse(actual instanceof FritzBoxCallList_Actual);
+			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_07_20);
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_05_28);
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_04_86);
 		} else if (expected == FritzBoxCallList_Pre_05_28.class) {
 			Assert.assertFalse(actual instanceof FritzBoxCallList_Actual);
+			Assert.assertFalse(actual instanceof FritzBoxCallList_Pre_07_20);
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_05_28);
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_04_86);
 		} else if (expected == FritzBoxCallList_Pre_04_86.class) {
 			Assert.assertFalse(actual instanceof FritzBoxCallList_Actual);
+			Assert.assertFalse(actual instanceof FritzBoxCallList_Pre_07_20);
 			Assert.assertFalse(actual instanceof FritzBoxCallList_Pre_05_28);
 			Assert.assertTrue(actual instanceof FritzBoxCallList_Pre_04_86);
 		}
@@ -92,7 +100,7 @@ public class FritzBoxCallerListFactoryTests {
 
 		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
 
-		assertFirmwareClass(FritzBoxCallList_Actual.class, result);
+		assertFirmwareClass(FritzBoxCallList_Pre_07_20.class, result);
 	}
 
 	@Test
@@ -101,6 +109,43 @@ public class FritzBoxCallerListFactoryTests {
 
 		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
 
+		assertFirmwareClass(FritzBoxCallList_Pre_07_20.class, result);
+	}
+
+	@Test
+	public void test_07_00() {
+		mockFirmware(7, 00);
+
+		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
+
+		assertFirmwareClass(FritzBoxCallList_Pre_07_20.class, result);
+	}
+
+	@Test
+	public void test_07_20() {
+		mockFirmware(7, 20);
+
+		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
+
 		assertFirmwareClass(FritzBoxCallList_Actual.class, result);
 	}
+
+	@Test
+	public void test_07_50() {
+		mockFirmware(7, 50);
+
+		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
+
+		assertFirmwareClass(FritzBoxCallList_Actual.class, result);
+	}
+
+	@Test
+	public void test_08_00() {
+		mockFirmware(8, 00);
+
+		BoxCallListInterface result = FritzBoxCallerListFactory.createFritzBoxCallListFromFirmware(mockedFirmware, mockedFritzBox, null);
+
+		assertFirmwareClass(FritzBoxCallList_Actual.class, result);
+	}
+
 }
