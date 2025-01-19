@@ -1,3 +1,13 @@
+﻿JFritz 0.7.9:
+- Update Changelogs
+- Fix caller list disable on box after fetching for fos 7.2
+- rename file as git is a bad copy of svn
+- Add caller list button to menu bar
+- Update developer credits
+- Bump maven configuration from 1.7 to 1.8
+- Bump httpclient from 4.5.3 to 4.5.13
+- Bump junit from 4.8.1 to 4.13.1
+
 ﻿JFritz 0.7.8:
 - Bugfix: enable usage of dial assist if login method is PASSWORD (without an username)
 - Bugfix: Fixed errors with Java 11 or newer
