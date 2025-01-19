@@ -465,6 +465,15 @@ public class JFritzWindow extends JFrame implements Runnable, ActionListener,
 		lookupButton.setIcon(getImage("reverselookup.png")); //$NON-NLS-1$
 		mBar.add(lookupButton);
 
+		mBar.addSeparator();
+
+		button = new JButton();
+		button.setActionCommand("callerlist"); //$NON-NLS-1$
+		button.addActionListener(this);
+		button.setIcon(getImage("callerlist.png")); //$NON-NLS-1$
+		button.setToolTipText(messages.getMessage("callerlist")); //$NON-NLS-1$
+		mBar.add(button);
+
 		button = new JButton();
 		button.setActionCommand("phonebook"); //$NON-NLS-1$
 		button.addActionListener(this);
@@ -478,6 +487,8 @@ public class JFritzWindow extends JFrame implements Runnable, ActionListener,
 		button.setIcon(getImage("quickdial.png")); //$NON-NLS-1$
 		button.setToolTipText(messages.getMessage("quickdials")); //$NON-NLS-1$
 		mBar.add(button);
+
+		mBar.addSeparator();
 
 		button = new JButton();
 		button.setActionCommand("delete_fritzbox_callerlist"); //$NON-NLS-1$
