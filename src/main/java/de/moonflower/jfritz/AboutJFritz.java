@@ -94,11 +94,11 @@ public class AboutJFritz extends JDialog implements ActionListener {
 
 		gbc.gridx = 0;
 		gbc.gridy = 4;
-		mainPanel.add(admin, gbc);
+		mainPanel.add(newLine, gbc);
 
 		gbc.gridx = 0;
 		gbc.gridy = 5;
-		mainPanel.add(initiator, gbc);
+		mainPanel.add(newLine, gbc);
 
 		gbc.gridx = 0;
 		gbc.gridy = 6;
@@ -166,9 +166,11 @@ public class AboutJFritz extends JDialog implements ActionListener {
 
 	private void showCredits() {
 		JOptionPane.showMessageDialog(this, "Active Developers:\n"
-		+ "Robert Palmer <robert@jfritz.org>\n" 	//$NON-NLS-1$
+		+ "You!\n" 	//$NON-NLS-1$
 		+ "\n"													//$NON-NLS-1$
 		+ "Former Developers:\n" 								//$NON-NLS-1$
+		+ "fda\n" 	//$NON-NLS-1$
+		+ "Robert Palmer <robert@jfritz.org>\n" 	//$NON-NLS-1$
 		+ "Arno Willig <akw@thinkwiki.org>\n"					//$NON-NLS-1$
 		+ "Christian Klein <kleinch@users.sourceforge.net>\n" 	//$NON-NLS-1$
 		+ "Benjamin Schmitt <little_ben@users.sourceforge.net>\n" //$NON-NLS-1$
