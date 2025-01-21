@@ -92,6 +92,9 @@ public class CallerList extends AbstractTableModel
 	// is the type exported from a 7170 with a >= XX.04.12
 	private final static String EXPORT_CSV_FORMAT_PUSHSERVICE_NEW = "Typ; Datum; Name; Rufnummer; Nebenstelle; Eigene Rufnummer; Dauer";
 
+	// is the type exported with fos XX.08.00
+	private final static String EXPORT_CSV_FORMAT_PUSHSERVICE_FOS8 = "Typ;Datum;Name;Rufnummer;Landes-/Ortsnetzbereich;Nebenstelle;Eigene Rufnummer;Dauer";
+
 	private final static String EXPORT_CSV_FORMAT_PUSHSERVICE_ENGLISH = "Type; Date; Number; Extension; Local Number; Duration";
 
 	// english firmware, unknown version
@@ -1078,6 +1081,13 @@ public class CallerList extends AbstractTableModel
 				csvImport.mapColumn(4, CallerTable.COLUMN_PORT);
 				csvImport.mapColumn(5, CallerTable.COLUMN_ROUTE);
 				csvImport.mapColumn(6, CallerTable.COLUMN_DURATION);
+			} else if (secondLine.equals(EXPORT_CSV_FORMAT_PUSHSERVICE_FOS8)) {
+				csvImport.mapColumn(0, CallerTable.COLUMN_TYPE);
+				csvImport.mapColumn(1, CallerTable.COLUMN_DATE);
+				csvImport.mapColumn(3, CallerTable.COLUMN_NUMBER);
+				csvImport.mapColumn(5, CallerTable.COLUMN_PORT);
+				csvImport.mapColumn(6, CallerTable.COLUMN_ROUTE);
+				csvImport.mapColumn(7, CallerTable.COLUMN_DURATION);
 			}
 		} else if (firstLine.equals(EXPORT_CSV_FORMAT_JANRUFMONITOR)) {
 			// away;20.08.2009 12:28;+49 (152) number;Name;MSN;27 min ;
