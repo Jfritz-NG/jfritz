@@ -1,3 +1,8 @@
+JFritz 0.8.0:
+- Update Changelogs
+- Add caller list import for fos 8.0 files
+- Fix caller list parsing for fos 8.0 webif
+
 ﻿JFritz 0.7.9:
 - Update Changelogs
 - Fix caller list disable on box after fetching for fos 7.2
