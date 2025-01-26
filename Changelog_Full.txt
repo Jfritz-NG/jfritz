@@ -20,6 +20,10 @@ TODO tel.search.ch überprüfen und reparieren
 - TODO: Sounds trennen und individualisierbar gestalten
 - TODO: Ist nicht FritzBox-AM spezifisch. Für alle AMs implementieren und konfigurierbar gestalten
 
+JFritz 0.8.1:
+- Update Changelogs
+- Workaround for casting problem with new Java
+
 JFritz 0.8.0:
 - Update Changelogs
 - Add caller list import for fos 8.0 files
