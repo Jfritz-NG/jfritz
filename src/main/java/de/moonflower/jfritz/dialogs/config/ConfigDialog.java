@@ -196,13 +196,12 @@ public class ConfigDialog extends JDialog {
 				rest = "";
 			}
 
-			@SuppressWarnings("unchecked")
-			Enumeration<ConfigTreeNode> en = currentNode.children();
+			Enumeration en = currentNode.children();
 			ConfigTreeNode child = rootNode;
 			boolean found = false;
 			while (en.hasMoreElements() && !found)
 			{
-				child = en.nextElement();
+				child = (ConfigTreeNode) en.nextElement();
 				if (child.toString().equals(path))
 				{
 					found = true;
