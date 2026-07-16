@@ -1,0 +1,14 @@
+# git log --use-mailmap --pretty='%aN <%aE>' | sort -u
+# git log --use-mailmap --format='%aN <%aE>' | sort -n | uniq -c
+# git log --use-mailmap --format='%aN <%aE>' | sort    | uniq -c | sort -nr
+# git shortlog -sne HEAD
+
+
+Robert Palmer <jfritz@robotniko.de> <robroy@robotniko.de>
+Robert Palmer <jfritz@robotniko.de> <Robert.Palmer@robotniko.de>
+Robert Palmer <jfritz@robotniko.de> <robert.palmer@robotniko.de>
+Robert Palmer <jfritz@robotniko.de> robotniko <robert.palmer@robotniko.de>
+Robert Palmer <jfritz@robotniko.de> rpalmer <robert.palmer@1und1.de>
+Robert Palmer <jfritz@robotniko.de> <robert.palmer@1und1.de>
+
+
