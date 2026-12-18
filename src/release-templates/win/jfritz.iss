@@ -168,20 +168,20 @@ Name: {app}\log4j.log; Type: files
 
 [CustomMessages]
 de.NoJavaInstalled1=Setup hat festgestellt das keine Java Runtime installiert ist.
-de.NoJavaInstalled2=Sie m�ssen mindestens Java Runtime 1.7 oder h�her installiert haben um das Setup fortzusetzen.
+de.NoJavaInstalled2=Sie m�ssen mindestens Java Runtime 1.8 oder h�her installiert haben um das Setup fortzusetzen.
 de.NoJavaInstalled3=Bitte gehen Sie zu http://www.java.com/en/download/manual.jsp und installieren eine aktuelle Version.
 de.NoJavaInstalled4=Danach k�nnen Sie das Setup erneut ausf�hren.
 
-en.NoJavaInstalled1=No Java Runtime installed. To run JFritz you need at least Java Runtime 1.7.
+en.NoJavaInstalled1=No Java Runtime installed. To run JFritz you need at least Java Runtime 1.8.
 en.NoJavaInstalled2=Please install the latest Java version (http://www.java.com/en/download/manual.jsp)
 en.NoJavaInstalled3=and then restart installation of JFritz.
 en.NoJavaInstalled4=
 
-de.WrongJavaVersion1=Setup hat festgestellt dass Sie eine Java Version unter 1.7 benutzen, JFritz ben�tigt aber mindestens Java 1.7.
+de.WrongJavaVersion1=Setup hat festgestellt dass Sie eine Java Version unter 1.8 benutzen, JFritz ben�tigt aber mindestens Java 1.8.
 de.WrongJavaVersion2=Bitte gehen Sie zu http://www.java.com/en/download/manual.jsp und installieren eine aktuelle Version.
 de.WrongJavaVersion3=Danach k�nnen Sie das Setup erneut ausf�hren.
 
-en.WrongJavaVersion1=JFritz need at least Java Runtime Environment 1.7 but you have installed an older version.
+en.WrongJavaVersion1=JFritz need at least Java Runtime Environment 1.8 but you have installed an older version.
 en.WrongJavaVersion2=Please install the latest Java version (http://www.java.com/en/download/manual.jsp)
 en.WrongJavaVersion3=and then restart installation of JFritz.
 
@@ -444,7 +444,7 @@ begin
           Result := false;
           end
      else begin
-          if (getJavaVersion()) < '1.7' then begin
+          if (getJavaVersion()) < '1.8' then begin
                MsgBox(CustomMessage('WrongJavaVersion1') + #13
                     + CustomMessage('WrongJavaVersion2') + #13
                     + CustomMessage('WrongJavaVersion3'), mbInformation, MB_OK);

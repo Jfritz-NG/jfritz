@@ -537,7 +537,7 @@
                             <mainClass>de.moonflower.jfritz.Main</mainClass>
                             <bundleName>${capitalizedName}</bundleName>
                             <iconFile>images/jfritz.icns</iconFile>
-                            <jvmVersion>1.7+</jvmVersion>
+                            <jvmVersion>1.8+</jvmVersion>
                             <jvmOptions>-Xmx512m</jvmOptions>
                             <additionalClasspath>lang</additionalClasspath>
                             <workingDirectory>$APP_ROOT/Contents/Java</workingDirectory>
@@ -703,7 +703,7 @@
                                         <preCp>lang</preCp>
                                     </classPath>
                                     <jre>
-                                        <minVersion>1.7.0</minVersion>
+                                        <minVersion>1.8.0</minVersion>
                                         <jdkPreference>preferJre</jdkPreference>
                                         <initialHeapSize>128</initialHeapSize>
                                         <maxHeapSize>512</maxHeapSize>
