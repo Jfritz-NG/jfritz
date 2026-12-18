@@ -25,8 +25,8 @@
         <exec.wine>/usr/bin/wine64</exec.wine>
         <exec.iscc>/home/robert/.wine/drive_c/Program Files (x86)/Inno Setup 5/ISCC.exe</exec.iscc>
 
-        <version.proxy>1.0.2</version.proxy>
-        <version.fboxlib>1.0.26</version.fboxlib>
+        <version.proxy>1.0.3</version.proxy>
+        <version.fboxlib>1.0.27</version.fboxlib>
         <version.reverseLookup>1.0.12</version.reverseLookup>
         <version.FritzTR064>0.9.5</version.FritzTR064>
 
