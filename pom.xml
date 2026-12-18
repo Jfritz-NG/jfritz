@@ -28,7 +28,7 @@
         <version.proxy>1.0.3</version.proxy>
         <version.fboxlib>1.0.27</version.fboxlib>
         <version.reverseLookup>1.0.13</version.reverseLookup>
-        <version.FritzTR064>0.9.5</version.FritzTR064>
+        <version.FritzTR064>0.9.7</version.FritzTR064>
 
         <version.httpClient>4.5.13</version.httpClient>
         <version.commonsIo>2.4</version.commonsIo>
