@@ -412,6 +412,17 @@
     </build>
 
     <profiles>
+
+        <profile>
+            <id>java9-tests</id>
+            <activation>
+                <jdk>[9,)</jdk>
+            </activation>
+            <properties>
+                <argLine>--add-opens=java.base/java.lang=ALL-UNNAMED</argLine>
+            </properties>
+        </profile>
+
         <profile>
             <id>packageArchives</id>
             <activation>
