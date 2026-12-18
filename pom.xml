@@ -45,7 +45,7 @@
     </properties>
 
     <scm>
-        <developerConnection>scm:git:https://github.com/jfritz-org/jfritz.git</developerConnection>
+        <developerConnection>scm:git:https://github.com/jfritz-ng/jfritz.git</developerConnection>
     </scm>
 
     <distributionManagement>
