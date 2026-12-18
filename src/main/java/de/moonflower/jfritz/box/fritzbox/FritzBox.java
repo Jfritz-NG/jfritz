@@ -1534,7 +1534,11 @@ public class FritzBox extends BoxClass {
 
 	private Response synchronizedTR064Call(final Action action, final Map<String, Object> arguments) throws IOException {
 		synchronized (this) {
-			return action.execute(arguments);
+			try {
+				return action.execute(arguments);
+			} catch (UnauthorizedException e) {
+				throw new IOException(e);
+			}
 		}
 	}
 }

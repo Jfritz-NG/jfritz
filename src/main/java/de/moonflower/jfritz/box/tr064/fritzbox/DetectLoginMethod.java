@@ -4,6 +4,7 @@ import de.bausdorf.avm.tr064.Action;
 import de.bausdorf.avm.tr064.FritzConnection;
 import de.bausdorf.avm.tr064.Response;
 import de.bausdorf.avm.tr064.Service;
+import de.bausdorf.avm.tr064.UnauthorizedException;
 
 import java.io.IOException;
 
@@ -54,6 +55,8 @@ public class DetectLoginMethod {
                                     return LoginMethod.UNKNOWN;
                                 }
                             }
+                        } catch (UnauthorizedException e) {
+                            return LoginMethod.PASSWORD_ONLY;
                         } catch (IOException e) {
                             if (e.getMessage().contains("401")) {
                                 return LoginMethod.PASSWORD_ONLY;
@@ -64,7 +67,7 @@ public class DetectLoginMethod {
                     }
                 }
             }
-        } catch (IOException e) {
+        } catch (IOException | UnauthorizedException e) {
             return LoginMethod.UNKNOWN;
         }
 

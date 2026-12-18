@@ -4,6 +4,7 @@ import de.bausdorf.avm.tr064.Action;
 import de.bausdorf.avm.tr064.FritzConnection;
 import de.bausdorf.avm.tr064.Response;
 import de.bausdorf.avm.tr064.Service;
+import de.bausdorf.avm.tr064.UnauthorizedException;
 
 import java.io.IOException;
 
@@ -33,7 +34,7 @@ public class DetectFirmware {
                     }
                 }
             }
-        } catch (IOException e) {
+        } catch (IOException | UnauthorizedException e) {
             fritzBoxName = "Communication error";
             firmwareVersion = "0.0.0";
         }

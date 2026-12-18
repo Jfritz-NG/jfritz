@@ -145,7 +145,7 @@ public class DetectFritzConnection {
                     }
                 }
             }
-        } catch (UnsupportedOperationException | NoSuchFieldException | NoSuchAlgorithmException | KeyStoreException | KeyManagementException | ParseException e) {
+        } catch (UnsupportedOperationException | NoSuchFieldException | NoSuchAlgorithmException | KeyStoreException | KeyManagementException | ParseException | UnauthorizedException e) {
             throw new IOException("Security port not detected due to an exception", e);
         }
 
@@ -182,7 +182,7 @@ public class DetectFritzConnection {
             } else {
                 return false;
             }
-        } catch (IOException | NoSuchAlgorithmException | KeyStoreException | KeyManagementException e) {
+        } catch (IOException | NoSuchAlgorithmException | KeyStoreException | KeyManagementException | UnauthorizedException e) {
             return false;
         }
     }
@@ -212,7 +212,7 @@ public class DetectFritzConnection {
                     }
                 }
             }
-        } catch (IOException e) {
+        } catch (IOException | UnauthorizedException e) {
             System.err.println("Could not detect anonymous login due to exception: " + e.getMessage());
         }
 
@@ -237,7 +237,7 @@ public class DetectFritzConnection {
                     }
                 }
             }
-        } catch (IOException e) {
+        } catch (IOException | UnauthorizedException e) {
             System.err.println("Could not detect two factor due to exception: " + e.getMessage());
         }
 
@@ -265,7 +265,7 @@ public class DetectFritzConnection {
                     }
                 }
             }
-        } catch (IOException e) {
+        } catch (IOException | UnauthorizedException e) {
             System.err.println("Could not detect dial port due to exception: " + e.getMessage());
         }
 
